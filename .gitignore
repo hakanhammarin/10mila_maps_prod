@@ -1,0 +1,14 @@
+# Input maps and generated output
+maps*/
+out_maps*
+
+# Team forking data (csv + Numbers sources — same data, repo is public)
+gafflingar*
+Gafflingar*
+
+# Archives
+*.zip
+
+# macOS / Python noise
+.DS_Store
+__pycache__/
