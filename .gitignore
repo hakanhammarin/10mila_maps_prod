@@ -6,6 +6,11 @@ out_maps*
 gafflingar*
 Gafflingar*
 
+# Kontrollkoll output (keep scripts and RAPPORT.md)
+kontrollkoll*/overlay_maps_*
+kontrollkoll*/*.json
+kontrollkoll*/*.csv
+
 # Archives
 *.zip
 
